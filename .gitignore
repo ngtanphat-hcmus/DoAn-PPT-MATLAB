@@ -1,0 +1,10 @@
+*.asv
+*.autosave
+*.m~
+slprj/
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.DS_Store
+Thumbs.db
+desktop.ini
